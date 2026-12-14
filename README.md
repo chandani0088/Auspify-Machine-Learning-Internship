@@ -1,55 +1,58 @@
-# Netflix Recommendation System
+# 🎬 Netflix Content Recommendation System
 
-A Machine Learning internship project focused on building a content-based recommendation system using Netflix Movies and TV Shows data.
+A content-based recommendation system that suggests similar Netflix movies and TV shows based on their content features.
 
-## Project Overview
+## 📌 Project Overview
 
-This project aims to recommend similar Netflix titles based on content features such as genres, directors, countries, and other available attributes.
+The Netflix Content Recommendation System helps users discover movies and TV shows similar to their selected title.
 
-## Dataset Information
+It uses Natural Language Processing (NLP) techniques, TF-IDF Vectorization, and Cosine Similarity to identify similarities between content features such as type, director, country, and genre.
 
-- Total records: 8,790
-- Total features: 10
-- Movies: 6,126
-- TV Shows: 2,664
-- Missing values in original dataset: 0
+The project also includes an interactive Streamlit web application.
 
-Dataset file expected at:
+## ✨ Features
 
-`data/raw/Dataset.csv`
+- Content-based movie and TV show recommendations.
+- Text preprocessing and feature engineering.
+- TF-IDF Vectorization for feature extraction.
+- Cosine Similarity to calculate content similarity.
+- Interactive Streamlit user interface.
+- Configurable number of recommendations.
+- Automated unit testing using Pytest.
 
-The dataset is not included in this repository. Add the authorized dataset locally before running the project.
+## ⚙️ How It Works
 
-## Work Completed
+1. **Data Loading:** Loads the Netflix dataset.
+2. **Data Preprocessing:** Cleans text, handles missing values, and prepares the data.
+3. **Feature Engineering:** Combines type, director, country, and genre information into content features.
+4. **TF-IDF Vectorization:** Converts text features into numerical vectors.
+5. **Cosine Similarity:** Calculates similarity between Netflix titles.
+6. **Recommendation:** Returns the most similar titles selected by the user.
 
-- Project structure setup
-- Python virtual environment setup
-- Dependency installation
-- Dataset loading
-- Exploratory Data Analysis (EDA)
-- Duplicate record analysis
-- Content type distribution analysis
-- Genre and country analysis
-- Initial data preprocessing implementation
-
-## Technologies Used
+## 🛠️ Tech Stack
 
 - Python
 - Pandas
 - NumPy
 - Scikit-learn
+- TF-IDF Vectorizer
+- Cosine Similarity
+- Streamlit
 - Matplotlib
 - Seaborn
-- Streamlit
+- Pytest
 
-## Project Structure
+## 📂 Project Structure
 
 ```text
 Task_1_Recommendation_System/
+│
 ├── data/
 │   ├── raw/
 │   └── processed/
+│
 ├── notebooks/
+│
 ├── src/
 │   └── recommendation_engine/
 │       ├── data_loader.py
@@ -57,47 +60,126 @@ Task_1_Recommendation_System/
 │       ├── feature_engineering.py
 │       ├── recommender.py
 │       └── evaluation.py
+│
 ├── app/
+│   └── streamlit_app.py
+│
 ├── tests/
+│   ├── conftest.py
+│   ├── test_preprocessing.py
+│   └── test_recommender.py
+│
 ├── artifacts/
 ├── outputs/
 ├── docs/
+│
 ├── requirements.txt
 ├── .gitignore
-└── README.md
+├── README.md
+└── LICENSE
 ```
 
-## Installation
+## 📊 Dataset Information
+
+The project uses a Netflix Movies and TV Shows dataset.
+
+- Total records: 8,790
+- Movies: 6,126
+- TV Shows: 2,664
+- Total features: 10
+
+The recommendation system uses available metadata. The dataset does not contain movie descriptions or user interaction history.
+
+## 🚀 Installation and Setup
+
+### 1. Clone the repository
 
 ```bash
-git clone YOUR_REPOSITORY_URL
-cd Task_1_Recommendation_System
+git clone https://github.com/chandani0088/Netflix-Content-Recommendation-System.git
+```
 
+### 2. Navigate to the project folder
+
+```bash
+cd Netflix-Content-Recommendation-System
+```
+
+### 3. Create a virtual environment
+
+```bash
 python -m venv .venv
 ```
 
-Activate environment on Windows:
+### 4. Activate the environment (Windows)
 
 ```bash
 .venv\Scripts\activate
 ```
 
-Install dependencies:
+### 5. Install dependencies
 
 ```bash
 pip install -r requirements.txt
 ```
 
-Place the authorized `Dataset.csv` file inside `data/raw/`.
+### 6. Add the dataset
 
-## Project Status
+Place the provided dataset at:
 
-Currently completed: Dataset loading, EDA, and initial preprocessing.
+```text
+data/raw/Dataset.csv
+```
 
-Recommendation engine development is in progress.
+### 7. Run the project pipeline
 
-## Author
+```bash
+python -m src.recommendation_engine.data_loader
+python -m src.recommendation_engine.preprocessing
+python -m src.recommendation_engine.feature_engineering
+```
 
-Chandani Kumari
+### 8. Run the Streamlit application
 
-Machine Learning Intern
+```bash
+streamlit run app/streamlit_app.py
+```
+
+## 🧪 Testing
+
+The project uses Pytest for automated testing.
+
+Run:
+
+```bash
+pytest -v
+```
+
+The test suite covers:
+
+- Text cleaning.
+- Missing and empty values.
+- Similarity matrix generation.
+- Similarity score validation.
+- Recommendation generation.
+- Exclusion of the selected title.
+- Invalid title handling.
+
+## 🔮 Future Improvements
+
+- Integrate movie descriptions and plot summaries.
+- Add user-based and collaborative filtering.
+- Improve recommendation quality with additional metadata.
+- Explore hybrid recommendation techniques.
+- Add recommendation evaluation using a suitable relevance dataset.
+
+## 👩‍💻 Author
+
+**Chandani Kumari**
+
+B.Tech Computer Science Student | Aspiring AI Engineer
+
+GitHub: https://github.com/chandani0088
+
+---
+
+*Developed as part of the Auspify Machine Learning Internship.*
