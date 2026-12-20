@@ -1,280 +1,81 @@
+# Auspify Machine Learning Internship
 
-# Netflix Audience Rating Classification
+A collection of four Machine Learning projects developed as part of my Machine Learning Internship at Auspify Technologies.
 
-A Machine Learning project that predicts the maturity rating of Netflix movies and TV shows using content metadata.
+This repository demonstrates practical experience in data preprocessing, exploratory data analysis, supervised learning, unsupervised learning, model evaluation, and building interactive applications.
 
-## Project Overview
+## Projects
 
-This project uses supervised Machine Learning classification to predict Netflix content ratings such as TV-MA, TV-14, PG-13, PG, R and others.
+### Task 1: Netflix Content Recommendation System
+A recommendation system that analyzes Netflix content metadata to identify and recommend similar movies and TV shows.
 
-**Problem Type:** Multi-Class Classification
+**Key concepts:** Content-based filtering, feature engineering, similarity analysis, recommendation algorithms.
 
-## Dataset
+[View Project](Task_1_Recommendation_System/)
 
-- Total records: 8,790
-- Total features: 10
-- Missing values: 0
-- Target column: `rating`
-- Number of rating categories: 14
+### Task 3: Audience Rating Classification
+A supervised Machine Learning project that predicts Netflix maturity ratings using available content metadata.
 
-## Technologies Used
+**Key concepts:** Multi-class classification, preprocessing, feature engineering, Random Forest, model evaluation.
 
-- Python
-- Pandas and NumPy
-- Scikit-learn
-- Matplotlib and Seaborn
-- Streamlit
-- Pytest
+[View Project](Task_3_Audience_Rating_Classification/)
 
-## Machine Learning Workflow
+### Task 4: Content Segmentation
+An unsupervised Machine Learning project that groups Netflix content into meaningful segments based on metadata features.
 
-1. Data loading and exploration
-2. Feature engineering
-3. Data preprocessing
-4. Stratified train-test split
-5. Model training
-6. Model evaluation
-7. Prediction
-8. Streamlit web application
+**Key concepts:** K-Means clustering, clustering evaluation, cluster profiling, data visualization.
 
-## Models Implemented
+[View Project](Task_4_Content_Segmentation/)
 
-- Logistic Regression
-- Random Forest Classifier
+### Task 6: Content Success Analytics
+A metadata-based analytics project that explores content patterns and segments Netflix titles to generate business insights.
 
-Class balancing is handled using `class_weight="balanced"`.
+**Key concepts:** Exploratory data analysis, business KPIs, clustering, model optimization, interactive dashboard.
 
-## Model Performance
-
-Three machine learning models were evaluated on the test dataset.
-
-| Model | Accuracy | Weighted F1 |
-|---|---:|---:|
-| Logistic Regression | 44.14% | 46.71% |
-| Tuned Decision Tree | 48.41% | 47.93% |
-| Tuned Random Forest | **56.48%** | **54.23%** |
-
-### Best Model
-
-Tuned Random Forest achieved the highest test accuracy of **56.48%** and a weighted F1-score of **54.23%**.
-
-### Evaluation
-
-- Train-test split: 80:20
-- Training records: 7,032
-- Testing records: 1,758
-- Hyperparameter tuning: RandomizedSearchCV
-- Evaluation metrics: Accuracy, Precision, Recall and Weighted F1-score
-
-### Limitations
-
-The model performs better on frequently occurring rating categories. Performance is weaker on rare categories because of class imbalance and limited training examples.
-
-
-Random Forest achieved the best baseline performance.
-
-## Project Structure
-
-```text
-Task_3_Audience_Rating_Classification/
-├── app/
-│   └── streamlit_app.py
-├── artifacts/
-├── data/
-│   ├── raw/
-│   └── processed/
-├── docs/
-├── notebooks/
-├── outputs/
-│   └── figures/
-├── src/
-│   ├── train.py
-│   └── predict.py
-├── tests/
-│   └── test_model.py
-├── requirements.txt
-└── README.md
-```
-
-## Installation
-
-Clone the repository and navigate to this project folder.
-
-```bash
-pip install -r requirements.txt
-```
-
-Place the dataset at:
-
-`data/raw/Dataset.csv`
-
-## Train the Model
-
-```bash
-python src/train.py
-```
-
-This generates the trained model and evaluation outputs.
-
-## Run the Web Application
-
-```bash
-streamlit run app/streamlit_app.py
-```
-
-## Run Tests
-
-```bash
-python -m pytest tests -v
-```
-
-## Limitations
-
-- The dataset has imbalanced rating categories.
-- Some rare classes have very few samples.
-- Predictions are based on available metadata.
-- Performance can vary across different rating categories.
-
-## Future Improvements
-
-- Hyperparameter tuning
-- Better handling of rare classes
-- Advanced feature engineering
-- Model optimization
-- More detailed evaluation and deployment
-
-## Author
-
-Chandani Kumari
-
-Aspiring AI Engineer | Machine Learning Enthusiast
-
-# Netflix Audience Rating Classification
-
-A Machine Learning project that predicts the maturity rating of Netflix movies and TV shows using content metadata.
-
-## Project Overview
-
-This project uses supervised Machine Learning classification to predict Netflix content ratings such as TV-MA, TV-14, PG-13, PG, R and others.
-
-**Problem Type:** Multi-Class Classification
-
-## Dataset
-
-- Total records: 8,790
-- Total features: 10
-- Missing values: 0
-- Target column: `rating`
-- Number of rating categories: 14
+[View Project](Task_6_Content_Success_Analytics/)
 
 ## Technologies Used
 
-- Python
-- Pandas and NumPy
-- Scikit-learn
-- Matplotlib and Seaborn
-- Streamlit
-- Pytest
+- **Programming:** Python
+- **Data Analysis:** Pandas, NumPy
+- **Visualization:** Matplotlib, Seaborn
+- **Machine Learning:** Scikit-learn
+- **Application Development:** Streamlit
+- **Testing:** Pytest
+- **Version Control:** Git and GitHub
 
-## Machine Learning Workflow
-
-1. Data loading and exploration
-2. Feature engineering
-3. Data preprocessing
-4. Stratified train-test split
-5. Model training
-6. Model evaluation
-7. Prediction
-8. Streamlit web application
-
-## Models Implemented
-
-- Logistic Regression
-- Random Forest Classifier
-
-Class balancing is handled using `class_weight="balanced"`.
-
-## Model Performance
-
-| Model | Accuracy | Weighted F1 |
-|---|---:|---:|
-| Logistic Regression | 44.14% | 46.71% |
-| Random Forest | 54.38% | 52.71% |
-
-Random Forest achieved the best baseline performance.
-
-## Project Structure
+## Repository Structure
 
 ```text
-Task_3_Audience_Rating_Classification/
-├── app/
-│   └── streamlit_app.py
-├── artifacts/
-├── data/
-│   ├── raw/
-│   └── processed/
-├── docs/
-├── notebooks/
-├── outputs/
-│   └── figures/
-├── src/
-│   ├── train.py
-│   └── predict.py
-├── tests/
-│   └── test_model.py
-├── requirements.txt
-└── README.md
+Auspify-Machine-Learning-Internship/
+│
+├── Task_1_Recommendation_System/
+├── Task_3_Audience_Rating_Classification/
+├── Task_4_Content_Segmentation/
+├── Task_6_Content_Success_Analytics/
+│
+├── .gitignore
+├── README.md
+└── requirements.txt
 ```
 
-## Installation
+## Learning Outcomes
 
-Clone the repository and navigate to this project folder.
-
-```bash
-pip install -r requirements.txt
-```
-
-Place the dataset at:
-
-`data/raw/Dataset.csv`
-
-## Train the Model
-
-```bash
-python src/train.py
-```
-
-This generates the trained model and evaluation outputs.
-
-## Run the Web Application
-
-```bash
-streamlit run app/streamlit_app.py
-```
-
-## Run Tests
-
-```bash
-python -m pytest tests -v
-```
-
-## Limitations
-
-- The dataset has imbalanced rating categories.
-- Some rare classes have very few samples.
-- Predictions are based on available metadata.
-- Performance can vary across different rating categories.
-
-## Future Improvements
-
-- Hyperparameter tuning
-- Better handling of rare classes
-- Advanced feature engineering
-- Model optimization
-- More detailed evaluation and deployment
+- Applied supervised and unsupervised Machine Learning techniques.
+- Performed data cleaning and feature engineering.
+- Trained and evaluated Machine Learning models.
+- Analyzed datasets and extracted meaningful insights.
+- Developed interactive applications and dashboards.
+- Organized projects using Git and GitHub.
 
 ## Author
 
-Chandani Kumari
+**Chandani Kumari**
 
 Aspiring AI Engineer | Machine Learning Enthusiast
+
+[GitHub Profile](https://github.com/chandani0088)
+
+---
+
+*Developed as part of the Auspify Machine Learning Internship.*
