@@ -1,0 +1,9 @@
+NETFLIX AUTOMATED BUSINESS INSIGHTS
+=============================================
+
+1. Dataset contains 8790 Netflix titles.
+2. Movies dominate the dataset with 6126 titles.
+3. United States has the highest number of titles (3240).
+4. International Movies is the most frequently listed genre with 2752 occurrences.
+5. Cluster 0 is the largest content group with 5308 titles.
+6. Cluster 2 is the smallest content group with 285 titles.

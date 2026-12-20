@@ -1,0 +1,23 @@
+{
+    "model_name": "Netflix Content Pattern Clustering",
+    "algorithm": "KMeans",
+    "n_clusters": 4,
+    "n_init": 10,
+    "random_state": 42,
+    "silhouette_score": 0.2606,
+    "features": [
+        "release_year",
+        "duration_value",
+        "genre_count",
+        "country_count",
+        "added_year",
+        "added_month",
+        "content_age",
+        "type",
+        "rating",
+        "duration_type",
+        "country"
+    ],
+    "training_records": 8790,
+    "created_at": "2026-12-20T22:00:18.897318"
+}

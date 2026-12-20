@@ -1,22 +1,30 @@
 
-# Virtual Environment
+# Python virtual environments
 .venv/
 venv/
+env/
 
 # Python cache
 __pycache__/
-*.pyc
+*.py[cod]
+.pytest_cache/
 
 # Jupyter
 .ipynb_checkpoints/
 
-# Dataset files (keep local)
-data/raw/
-data/processed/
+# Datasets (keep local)
+**/data/raw/
+**/data/processed/
 
-# Model artifacts
-artifacts/*
-!artifacts/README.md
+# Model artifacts - keep trained models
+**/artifacts/*
+!**/artifacts/
+!**/artifacts/**
+
+# Generated outputs - keep reports and visualizations
+**/outputs/
+!**/outputs/
+!**/outputs/**
 
 # IDE files
 .vscode/
@@ -28,3 +36,8 @@ Thumbs.db
 
 # Logs
 *.log
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example

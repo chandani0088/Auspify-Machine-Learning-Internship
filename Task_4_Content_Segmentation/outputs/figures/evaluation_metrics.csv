@@ -1,0 +1,2 @@
+Algorithm,Number of Clusters,Inertia,Silhouette Score,Total Records
+K-Means,4,39836.27,0.1931,8790
